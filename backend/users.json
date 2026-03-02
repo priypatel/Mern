@@ -1,0 +1,77 @@
+[
+  {
+    "name": "Aarav Shah",
+    "email": "aarav.shah@example.com",
+    "age": 24
+  },
+  {
+    "name": "Riya Patel",
+    "email": "riya.patel@example.com",
+    "age": 27
+  },
+  {
+    "name": "Harsh Mehta",
+    "email": "harsh.mehta@example.com",
+    "age": 31
+  },
+  {
+    "name": "Neha Desai",
+    "email": "neha.desai@example.com",
+    "age": 29
+  },
+  {
+    "name": "Kunal Joshi",
+    "email": "kunal.joshi@example.com",
+    "age": 22
+  },
+  {
+    "name": "Ishita Bhatt",
+    "email": "ishita.bhatt@example.com",
+    "age": 26
+  },
+  {
+    "name": "Manan Trivedi",
+    "email": "manan.trivedi@example.com",
+    "age": 33
+  },
+  {
+    "name": "Jiya Patel",
+    "email": "jiya.patel@example.com",
+    "age": 21
+  },
+  {
+    "name": "Rohan Sharma",
+    "email": "rohan.sharma@example.com",
+    "age": 28
+  },
+  {
+    "name": "Meera Jain",
+    "email": "meera.jain@example.com",
+    "age": 35
+  },
+  {
+    "name": "Devansh Kapadia",
+    "email": "devansh.kapadia@example.com",
+    "age": 30
+  },
+  {
+    "name": "Kritika Shah",
+    "email": "kritika.shah@example.com",
+    "age": 23
+  },
+  {
+    "name": "Parth Sanghvi",
+    "email": "parth.sanghvi@example.com",
+    "age": 32
+  },
+  {
+    "name": "Sneha Chauhan",
+    "email": "sneha.chauhan@example.com",
+    "age": 28
+  },
+  {
+    "name": "Vivek Nair",
+    "email": "vivek.nair@example.com",
+    "age": 34
+  }
+]
